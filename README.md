@@ -57,4 +57,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues privately as desc
 
 ## License
 
-[MIT](LICENSE). Bundled third-party code keeps its own license: see `desktop-native/THIRD_PARTY_NOTICES.md` and the `LICENSE` files next to vendored code.
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). Bundled third-party code keeps its own license: see `desktop-native/THIRD_PARTY_NOTICES.md` and the `LICENSE` files next to vendored code.
