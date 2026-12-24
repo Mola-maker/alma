@@ -23,4 +23,4 @@ Thanks for helping. A few rules keep the codebase healthy:
    `feat(ios): …`) and say what the user sees.
 
 By contributing you agree that your contribution is licensed under the
-[MIT License](LICENSE).
+[MITNC-1.0 License (MIT + NO CLAUDE)](LICENSE).
